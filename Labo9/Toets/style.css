@@ -1,0 +1,74 @@
+/* Schrijf hier je CSS. */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e9;
+    color: #42382e;
+}
+
+#home{
+    font-size: 1.4em;
+    background-color: #563b29;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    background-color: #79543a;
+    color: white;
+    padding: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    background-color: #986b47;
+}
+
+ul{
+    list-style: none;
+    gap: 20px;
+}
+
+main{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#workshop{
+    width: 460px;
+    padding:25px;
+    border: 2px solid #c9b8a5;
+    background-color: white;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/*h2{*/
+/*    */
+/*}*/
+
+.status.full{
+    color: red;
+}
+
+.status{
+    color: green;
+}
+
+main p{
+    font-style: italic;
+}
+
+section p{
+    font-style: normal;
+}
+
+/*Inzichtvraag*/
+
+/* 2*20 + 460 + 2*25 + 2*2 = 554px breed */

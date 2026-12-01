@@ -1,0 +1,25 @@
+/*article opmaak*/
+article{
+    font-size: 1.2em;
+    margin: 0 10px 10px 10px;
+    border: 2px solid black;
+    overflow: hidden;
+}
+
+/*body opmaak*/
+body{
+    background-color: lightgray;
+}
+
+
+/* Even artikels: foto links */
+article:nth-child(odd) img {
+    float: left;
+    margin: 10px;
+}
+
+/* Oneven artikels: foto rechts */
+article:nth-child(even) img {
+    float: right;
+    margin: 10px;
+}
