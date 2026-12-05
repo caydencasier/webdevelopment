@@ -1,0 +1,11 @@
+.row div{
+    background-color: lightgray;
+    border: 15px solid white;
+    padding: 100px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+div.middle{
+    background-color: dimgray;
+}
