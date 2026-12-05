@@ -32,28 +32,29 @@ figcaption {
 }
 
 
-@media screen and(min-width: 768px) {
+/* TABLETS: vanaf 768px */
+@media screen and (min-width: 768px) {
 	body {
-		background: mediumpurple;
+		background-color: mediumpurple;
 	}
 
 	figure {
-		width: 48%;
-		display: inline-block;
-		box-sizing: border-box;
-		vertical-align: top;
+		width: 45%;
+		float: left;
+		margin: 1%;
 	}
-
 }
 
-	@media screen and(min-width: 992px) {
-		body {
-			background: lightgreen;
-		}
-
-		figure {
-			width: 31%
-		}
+/* DESKTOPS: vanaf 992px */
+@media screen and (min-width: 992px) {
+	body {
+		background-color: lightgreen;
 	}
 
+	figure {
+		width: 29%;
+		float: left;
+		margin: 1%;
+	}
+}
 
