@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Labo 11 - demo flexcontainer</title>
+    <style>
+        .flex-container {
+            justify-content: flex-end;
+            display: flex;
+            flex-flow: row wrap;
+            /*
+            flex-direction	row	Items staan horizontaal naast elkaar.
+            flex-wrap	nowrap	Alle items staan op één flexlijn.
+            justify-content	normal	Gedraagt zich als flex-start.
+            align-items	normal	Gedraagt zich als stretch.
+            align-content	normal	Gedraagt zich als stretch bij wrapping.
+            gap	normal	Geen tussenruimte (0px).
+             */
+            /*
+            De browser bepaalt eerst de grootte van de flexlijnen (De browser bepaalt de natuurlijke hoogte van de flexlijn op basis van het hoogste item), past vervolgens align-content toe en daarna align-items
+             */
+            height: 300px;
+            background-color: DodgerBlue;
+        }
+
+        .flex-container > div {
+            background-color: #f1f1f1;
+            margin: 10px;
+            padding: 20px;
+            font-size: 2em;
+            flex: 0 1 auto;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="flex-container">
+    <div>1</div>
+    <div>2</div>
+    <div>3</div>
+    <div>4</div>
+    <div>5</div>
+    <div>6</div>
+    <div>7</div>
+    <div>8</div>
+    <div>9</div>
+    <div>10</div>
+    <div>11</div>
+    <div>12</div>
+</div>
+
+</body>
+</html>
+<body>
+
+</body>
+</html>

@@ -45,16 +45,25 @@ figcaption {
 	}
 }
 
-/* DESKTOPS: vanaf 992px */
-@media screen and (min-width: 992px) {
+@media screen and (max-width: 700px) {
 	body {
-		background-color: lightgreen;
+		background-color: red;
 	}
 
-	figure {
-		width: 29%;
-		float: left;
-		margin: 1%;
+	main {
+		flex-direction: column;
 	}
 }
+
+/*@media screen and (min-width: 992px) {*/
+/*	body {*/
+/*		background-color: lightgreen;*/
+/*	}*/
+
+/*	figure {*/
+/*		width: 29%;*/
+/*		float: left;*/
+/*		margin: 1%;*/
+/*	}*/
+/*}*/
 
