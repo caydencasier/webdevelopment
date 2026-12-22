@@ -1,0 +1,47 @@
+.container{
+    display: grid;
+    gap: 10px;
+    grid-template-columns:  repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.container .block{
+    padding:20px;
+    color: white;
+    font-size: 4em;
+    font-weight:bold;
+    text-align:center;
+}
+
+.block.block1{
+    background: #b03532;
+    grid-area: 1/1/1/4;
+ }
+.block.block2{
+    background: indianred;
+    grid-area: 2/1/4/1;
+}
+.block.block3{
+    background: #30997a;
+    grid-area: 2/2/2/3;
+}
+.block.block4{
+    background: #33a8a5;
+    grid-area: 2/3/2/4;
+}
+.block.block5{
+    background: #da6f2b;
+    grid-area: 3/2/3/4;
+}
+.block.block6{
+    background: darkkhaki;
+    grid-area: 4/1/4/3;
+}
+.block.block7{
+    background: #30997a;
+    grid-area: 4/3/4/4;
+}
+.block.block8{
+    background: #b03532;
+    grid-area: 5/1/5/4;
+}

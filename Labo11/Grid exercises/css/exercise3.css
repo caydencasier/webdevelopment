@@ -1,0 +1,51 @@
+.container{
+    background-color: cornflowerblue;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr; /* Fr is a fractional unit
+        and 1fr is for 1 part of the available space. */
+
+    /* grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr; */
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.container .block{
+    margin:20px;
+    padding:20px;
+    background-color: white;
+}
+
+.block.block1{
+
+ }
+.block.block2{
+    grid-area: 1/5/1/5; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block3{
+    grid-area: 2/2/2/2; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block4{
+    grid-area: 2/4/2/4; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block5{
+    grid-area: 3/3/3/3; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block6{
+    grid-area: 4/2/4/2; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block7{
+    grid-area: 4/4/4/4; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block8{
+    grid-area: 5/1/5/1; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}
+.block.block9{
+    grid-area: 5/5/5/5; /* begin rij-lijn
+        / begin kolom-lijn / einde rij-lijn / einde kolom-lijn */
+}

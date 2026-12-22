@@ -1,0 +1,15 @@
+.container{
+    background-color: cornflowerblue;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* Fr is a fractional unit
+        and 1fr is for 1 part of the available space. */
+
+    /* grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr; */
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.container .block{
+    margin:50px;
+    padding:50px;
+    background-color: white;
+}
